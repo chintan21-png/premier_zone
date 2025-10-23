@@ -101,4 +101,4 @@ Implement authentication (Spring Security + JWT)
 
 Chintan Nakum
 📍 Developed using Spring Boot and PostgreSQL
-🔗 https://github.com/chintan21
+🔗 GitHub Profile
